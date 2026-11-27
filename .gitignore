@@ -1,0 +1,25 @@
+# Astro
+node_modules/
+dist/
+.astro/
+
+# Environment
+.env
+.env.*
+
+# Bun
+bun-cache/
+
+# Pagefind
+pagefind/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
