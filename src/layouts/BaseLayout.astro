@@ -100,6 +100,44 @@ const meta: SeoMeta =
       href={withBase('/fr/rss.xml')}
     />
     <SEO meta={meta} />
+    {/* JSON-LD structured data for search engines */}
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(
+        type === 'article'
+          ? {
+              '@context': 'https://schema.org',
+              '@type': 'BlogPosting',
+              headline: meta.title,
+              description: meta.description,
+              url: meta.canonical,
+              datePublished: publishedTime?.toISOString(),
+              dateModified: modifiedTime?.toISOString() ?? publishedTime?.toISOString(),
+              author: {
+                '@type': 'Person',
+                name: SITE.author.name,
+                url: SITE.author.url,
+              },
+              publisher: {
+                '@type': 'Person',
+                name: SITE.author.name,
+              },
+              ...(tags?.length ? { keywords: tags.join(', ') } : {}),
+            }
+          : {
+              '@context': 'https://schema.org',
+              '@type': 'WebSite',
+              name: SITE.title,
+              description: SITE.description,
+              url: SITE.url,
+              author: {
+                '@type': 'Person',
+                name: SITE.author.name,
+                url: SITE.author.url,
+              },
+            },
+      )}
+    />
     {/* Custom fonts configured via Astro Fonts API */}
     <Font cssVariable="--font-source-sans-3" />
     <Font cssVariable="--font-lato" />
