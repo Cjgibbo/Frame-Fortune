@@ -50,7 +50,7 @@ export const SITE: SiteConfig = {
   // ==========================================
 
   /** Default site title used as homepage <title> and meta. */
-  title: 'Build Log',
+  title: 'Fail Forward',
   /** Site tagline / description. */
   description:
     'A real-time record of building things — decisions, mistakes, fixes, and what came next.',
@@ -59,7 +59,7 @@ export const SITE: SiteConfig = {
     name: 'Chris',
     url: GITHUB_HANDLE ? `https://github.com/${GITHUB_HANDLE}` : undefined,
     avatar: avatarImg,
-    bio: 'Building things. Logging the process.',
+    bio: 'Building things. Breaking things. Logging the process.',
   },
   /** Default OG image. */
   defaultOgImage: ogDefaultImg.src,

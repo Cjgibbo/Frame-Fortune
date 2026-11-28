@@ -45,6 +45,14 @@ All those web apps I'd been running on GitHub could live on my own VMs. My own d
 
 You just have to love the game. I don't think you really do it to save money. It's more like a hobby that keeps compounding. You set up a system, realize you've got an extra bay for a hard drive or an extra node, and next thing you know you've got IP cameras around the house storing footage on your own local drives. No cloud. Your own stuff on your own hardware.
 
+## Why "Frame & Fortune" (and Why It Doesn't Matter)
+
+If you're wondering about the domain name — frameandfortuneusa.com — it's a leftover. I grabbed it free a while back when I was kicking around ideas for a print product venture. Never built it. Never used it. It just sat there.
+
+When I decided to start this devlog, I could've gone and registered something new. But that felt like exactly the kind of thing that stops people from starting. You don't need the perfect domain. You don't need the perfect name. You need to ship something. So I dusted off what I already had and put it to work.
+
+If anything, it's proof of concept for the whole blog — I've been dabbling long enough to have leftover domains lying around. And the "FF" ended up standing for something better anyway: **Fail Forward**. That's what this whole thing is about. Build, break, fix, keep going. The name can always change later. The work is what matters.
+
 ## Why a Devlog
 
 I've always read other people's build logs and technical blogs when I'm figuring something out. Individual people just documenting what they did — homelab setups, web hosting, whatever. It was always helpful, and I realized the base is very broad. Some go deep, some stay surface level. I always thought the things I do would never be helpful to someone else, but I threw that to the wind.
