@@ -2,8 +2,8 @@
 title: 'The Full Plan'
 description: 'Everything the Precision 5820 homelab is building toward — VMs, storage, networking, and the upgrade path. A living roadmap.'
 pubDate: 2026-11-29
-tags: [homelab, proxmox, self-hosting, roadmap, precision-5820]
-categories: ['Homelab']
+tags: [proxmox, self-hosting, roadmap]
+categories: [Homelab]
 pinned: true
 toc: true
 draft: false

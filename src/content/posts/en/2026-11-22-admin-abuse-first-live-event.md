@@ -2,17 +2,8 @@
 title: "Admin Abuse — Bananalet's First Live Event (and the Jackpot That Wiped Two Accounts)"
 description: "Building a theatrical 'hacked' event for ~100 kids, shipping it live with no staging environment, watching it break in twenty minutes, and what building a game for your kid actually does for you."
 pubDate: 2026-11-22
-tags:
-  - bananalet
-  - gamedev
-  - events
-  - node
-  - sqlite
-  - debugging
-  - parenting
-categories:
-  - bananalet
-  - builds
+tags: [gamedev, events, node, sqlite, debugging, parenting]
+categories: [Bananalet]
 heroImage: ""
 pinned: false
 toc: true

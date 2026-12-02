@@ -2,8 +2,8 @@
 title: "The NIC That Wouldn't Wake Up"
 description: "Five reboots, three fix attempts, and a dependency chain three layers deep — all to get a network card to come up at boot."
 pubDate: 2026-11-28
-tags: [precision-5820, proxmox, networking, systemd, homelab]
-categories: [Precision 5820]
+tags: [proxmox, networking, systemd]
+categories: [Homelab]
 ---
 
 ## The Setup

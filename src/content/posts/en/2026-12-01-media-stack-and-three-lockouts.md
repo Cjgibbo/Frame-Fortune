@@ -2,8 +2,8 @@
 title: 'Media Stack and Three Lockouts'
 description: 'Deployed the full media stack — Jellyfin, Sonarr, Radarr, Seerr, gluetun VPN — and fought through permissions, auth lockouts, and Docker networking to get it all talking.'
 pubDate: 2026-12-01
-tags: [homelab, docker, jellyfin, radarr, sonarr, seerr, gluetun]
-categories: ['Homelab']
+tags: [docker, jellyfin, radarr, sonarr, seerr, gluetun]
+categories: [Homelab]
 pinned: false
 toc: false
 draft: false

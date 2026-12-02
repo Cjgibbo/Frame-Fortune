@@ -2,8 +2,8 @@
 title: 'Tearing It Down and Getting It Right'
 description: 'Ripped out yesterday''s LVM-thin setup, passed the drive through raw, migrated Nextcloud to bind mounts, and got phone photos syncing to the server.'
 pubDate: 2026-11-30
-tags: [homelab, proxmox, nextcloud, docker, ssh, ubuntu]
-categories: ['Homelab']
+tags: [proxmox, nextcloud, docker, ssh, ubuntu]
+categories: [Homelab]
 pinned: false
 toc: false
 draft: false

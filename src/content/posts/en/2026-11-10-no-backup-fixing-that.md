@@ -2,7 +2,7 @@
 title: 'No Backup — Fixing That'
 description: 'Realized the entire game database had no backup. Set up rclone to Google Drive with daily automated backups and learned about cron jobs along the way.'
 pubDate: 2026-11-10
-tags: [bananalet, backup, rclone, sqlite, cron]
+tags: [backup, rclone, sqlite, cron]
 categories: [Bananalet]
 pinned: false
 toc: false

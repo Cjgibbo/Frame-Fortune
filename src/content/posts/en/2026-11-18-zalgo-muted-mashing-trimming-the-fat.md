@@ -2,15 +2,8 @@
 title: "Zalgo, Muted Mashing, and Trimming the Fat"
 description: "Fixing iOS icons, filtering glitch text, catching a strike escalation bug, building stealth bots for a quiet chat room, and consolidating ten tabs down to five."
 pubDate: 2026-11-18
-tags:
-  - bananalet
-  - moderation
-  - mobile
-  - ux
-  - bots
-categories:
-  - bananalet
-  - builds
+tags: [moderation, mobile, ux, bots]
+categories: [Bananalet]
 heroImage: ""
 pinned: false
 toc: true

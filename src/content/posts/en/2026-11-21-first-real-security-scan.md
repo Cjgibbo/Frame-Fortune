@@ -2,7 +2,7 @@
 title: 'First Real Security Scan — F Grade, Earned'
 description: 'Built my own security audit toolkit, set up the OptiPlex as a scan box, ran the first real audit of Bananalet, and learned what an F actually means.'
 pubDate: 2026-11-21
-tags: [security, bananalet, optiPlex, ubuntu, nginx, python]
+tags: [pen-testing, security, python, nginx, ubuntu]
 categories: [Homelab]
 pinned: false
 toc: false

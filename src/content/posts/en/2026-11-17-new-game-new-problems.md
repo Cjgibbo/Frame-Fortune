@@ -2,15 +2,8 @@
 title: "New Game, New Problems — Banana Peel and the Broadcast Flood"
 description: "Building a Minesweeper-lite minigame, shipping a big-win broadcast that immediately flooded chat, and the moment I realized these kids think Bananas are real money."
 pubDate: 2026-11-17
-tags:
-  - bananalet
-  - gamedev
-  - node
-  - sqlite
-  - debugging
-categories:
-  - bananalet
-  - builds
+tags: [gamedev, node, sqlite, debugging]
+categories: [Bananalet]
 heroImage: ""
 pinned: false
 toc: true

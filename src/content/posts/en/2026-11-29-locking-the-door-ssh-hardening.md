@@ -2,8 +2,8 @@
 title: "Locking the Door — SSH Hardening on the Proxmox Host"
 description: "Twelve sshd_config settings, a power outage mid-edit, and the difference between sshd and ssh on Debian."
 pubDate: 2026-11-29
-tags: [precision-5820, proxmox, ssh, security, crowdsec, homelab]
-categories: [Precision 5820]
+tags: [proxmox, ssh, security, crowdsec]
+categories: [Homelab]
 ---
 
 ## The Goal

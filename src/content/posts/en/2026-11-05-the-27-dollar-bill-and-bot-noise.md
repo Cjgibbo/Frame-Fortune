@@ -2,7 +2,7 @@
 title: 'The $27 Bill and Bot Noise'
 description: 'A 1 AM billing notification, a crypto mining scare that turned out to be an upsell, a forgotten password, and discovering what bot spam looks like on a kids game server.'
 pubDate: 2026-11-05
-tags: [bananalet, digitalocean, security, ssh, pm2]
+tags: [digitalocean, security, ssh, pm2]
 categories: [Bananalet]
 pinned: false
 toc: false

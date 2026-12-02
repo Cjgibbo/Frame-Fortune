@@ -2,8 +2,8 @@
 title: "First VM — Docker Host and Nextcloud"
 description: "Standing up the first virtual machine on Proxmox, the 32 MiB memory trap, and getting Nextcloud running in Docker."
 pubDate: 2026-11-29
-tags: [precision-5820, proxmox, docker, nextcloud, ubuntu, homelab]
-categories: [Precision 5820]
+tags: [proxmox, docker, nextcloud, ubuntu]
+categories: [Homelab]
 ---
 
 ## The Plan

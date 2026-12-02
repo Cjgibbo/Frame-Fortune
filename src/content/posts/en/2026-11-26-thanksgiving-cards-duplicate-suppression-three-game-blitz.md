@@ -1,8 +1,8 @@
 ---
 title: "Thanksgiving Cards, Duplicate Suppression, and a Three-Game Blitz"
 pubDate: 2026-11-26
-tags: [bananalet, gacha, mini-games, chess, battleship, tic-tac-toe, bug-fix]
-categories: [bananalet]
+tags: [gacha, mini-games, chess, battleship, tic-tac-toe, bug-fix]
+categories: [Bananalet]
 description: "625 cards and zero Thanksgiving pulls. Duplicate suppression for the gacha system. Then three mini-games built and shipped in a single session — tic-tac-toe, battleship, and chess."
 heroImage: ""
 pinned: false
