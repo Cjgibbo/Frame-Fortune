@@ -1,7 +1,7 @@
 ---
 title: "Christmas Pack, Stuck Matches, and Challenge Notifications"
 description: "Two sessions in one day: shipped the Christmas Feast Pack and stashed New Year's art, fixed a catalog tab-trap caught live, and cleared 43 orphaned game matches that had been quietly piling up for three weeks."
-date: 2026-12-21
+pubDate: 2026-12-21
 tags: [gamedev, node, sqlite, ux]
 categories: [Bananalet]
 draft: false

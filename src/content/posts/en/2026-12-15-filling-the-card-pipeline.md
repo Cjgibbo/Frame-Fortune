@@ -1,7 +1,7 @@
 ---
 title: "Filling the Card Pipeline"
 description: "Shipped Storm Chasers, seeded 12 Gorilla commemoratives under time pressure, scoped a 58-card annual roster, patched release-gate leaks, and handled a CVE side-quest."
-date: 2026-12-15
+pubDate: 2026-12-15
 tags: [gamedev, content, node, sqlite, security]
 categories: [Bananalet]
 draft: false

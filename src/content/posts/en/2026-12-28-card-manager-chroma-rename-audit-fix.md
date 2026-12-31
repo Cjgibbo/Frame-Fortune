@@ -1,7 +1,7 @@
 ---
 title: "Card Manager, Chroma Rename, and an Audit Log Bug"
 description: "Took the word 'chroma' out of the display labels and settled months of naming confusion, built the first bite of the Level 5 Card Manager, and fixed a gorilla audit log bug that was tagging random players on every row."
-date: 2026-12-28
+pubDate: 2026-12-28
 tags: [gamedev, ux, sqlite, node]
 categories: [Bananalet]
 draft: false

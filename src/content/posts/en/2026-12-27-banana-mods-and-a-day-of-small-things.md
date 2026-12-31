@@ -1,7 +1,7 @@
 ---
 title: "Banana Mods and a Day of Small Things"
 description: "Scoped Banana Mods end to end, re-priced the server takeover against a 700x whale spread, moved suggestions in-house, raised image upload limits, and shipped P5 Takeover — all across a scattered day that wasn't supposed to look like this."
-date: 2026-12-27
+pubDate: 2026-12-27
 tags: [gamedev, node, sqlite, nginx]
 categories: [Bananalet]
 draft: false

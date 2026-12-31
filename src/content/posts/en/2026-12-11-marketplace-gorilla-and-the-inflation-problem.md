@@ -1,7 +1,7 @@
 ---
 title: "Marketplace, Gorilla, and the Inflation Problem"
 description: "Shipped the full marketplace in six phases, watched the first 25-million-banana sale prove the economy needs sinks, then built the first one end-to-end."
-date: 2026-12-11
+pubDate: 2026-12-11
 tags: [gamedev, economy, node, sqlite]
 categories: [Bananalet]
 draft: false

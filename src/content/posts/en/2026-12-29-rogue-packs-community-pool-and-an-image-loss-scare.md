@@ -1,7 +1,7 @@
 ---
 title: "Rogue Packs, the Community Pool, and an Image Loss Scare"
 description: "Split the card system into two pools so user-generated cards get their own clean lane, shipped the Rogue Pack, chased missing images that turned out to have never been backed up, and hardened the nightly backup to actually cover the uploads."
-date: 2026-12-29
+pubDate: 2026-12-29
 tags: [gamedev, sqlite, node, backups]
 categories: [Bananalet]
 draft: false

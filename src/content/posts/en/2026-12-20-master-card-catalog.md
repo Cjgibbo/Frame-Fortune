@@ -1,7 +1,7 @@
 ---
 title: "Master Card Catalog"
 description: "Shipped the full 207-card catalog in four phases, rebuilt the astronomical image system to live locally, and hit a filename collision that quietly ate a player's card."
-date: 2026-12-20
+pubDate: 2026-12-20
 tags: [gamedev, nginx, node, sqlite]
 categories: [Bananalet]
 draft: false

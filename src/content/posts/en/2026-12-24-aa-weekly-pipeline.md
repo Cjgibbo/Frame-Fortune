@@ -1,7 +1,7 @@
 ---
 title: "AA Weekly Pipeline: 58 Cards Shipped in One Sitting"
 description: "The whole AA Weekly Card Pipeline — scope, code, 58 cards generated and seeded, deploy, two bug fixes — came together in one day to hit a Dec 26 first drop and land ILOVEYOU on Valentine's weekend."
-date: 2026-12-24
+pubDate: 2026-12-24
 tags: [gamedev, content, node, sqlite]
 categories: [Bananalet]
 draft: false
